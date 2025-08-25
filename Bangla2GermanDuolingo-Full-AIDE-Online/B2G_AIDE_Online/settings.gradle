@@ -1,0 +1,2 @@
+rootProject.name = 'Bangla2GermanDuolingoOnline'
+include ':app'

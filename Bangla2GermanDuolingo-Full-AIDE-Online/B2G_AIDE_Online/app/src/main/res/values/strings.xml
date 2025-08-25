@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Bangla→German Online</string>
+    <string name="base_lessons_url">https://example.com/lessons.json</string>
+</resources>

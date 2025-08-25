@@ -1,0 +1,42 @@
+{
+  "A1": [
+    {
+      "title": "স্বাগতম / Willkommen",
+      "body": "Hallo = হ্যালো, Guten Morgen = শুভ সকাল, Ich heiße ... = আমার নাম ..."
+    },
+    {
+      "title": "সংখ্যা / Zahlen",
+      "body": "eins, zwei, drei ... দশ পর্যন্ত গোনা।"
+    }
+  ],
+  "A2": [
+    {
+      "title": "দৈনন্দিন রুটিন",
+      "body": "Ich stehe um 7 Uhr auf... (আমি ৭টায় উঠি)"
+    },
+    {
+      "title": "অতীত কাল (Präteritum Basics)",
+      "body": "Ich war, du warst, er war ..."
+    }
+  ],
+  "B1": [
+    {
+      "title": "মতামত দেয়া",
+      "body": "Meiner Meinung nach... Ich denke, dass..."
+    },
+    {
+      "title": "চিঠি/ইমেইল লিখন",
+      "body": "Formell/Informell, Begrüßung, Schlussformel"
+    }
+  ],
+  "Goethe_B1": [
+    {
+      "title": "Hören – Übung 1",
+      "body": "অডিও শোনা ও MCQ (এই ডেমোতে টেক্সটে দেয়া)।"
+    },
+    {
+      "title": "Schreiben – Aufgabe",
+      "body": "Beschwerdebrief/Anfrage – উদাহরণ সহ।"
+    }
+  ]
+}
